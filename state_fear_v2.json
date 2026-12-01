@@ -1,21 +1,7 @@
 {
   "bot_id": "fear_v2",
-  "capital_eur": 205.1594822652474,
+  "capital_eur": 432.29573037948404,
   "open_positions": {
-    "SOL-EUR": {
-      "units": 1.94961332,
-      "entry_px": 62.916,
-      "stop_px": 62.72616036705592,
-      "trail_high": 67.046,
-      "invest": 122.9077,
-      "entry_ts": "2026-11-25T02:04:07.589901+00:00",
-      "entry_fng": 13,
-      "entry_rsi": 41.75,
-      "size_pct": 30.0,
-      "llm_beslissing": "KOOP",
-      "llm_confidence": 0.3,
-      "llm_reden": "Rule-based fallback: alle LLM agents gefaald."
-    },
     "BTC-EUR": {
       "units": 0.00159414,
       "entry_px": 53862.0,
@@ -29,32 +15,21 @@
       "llm_beslissing": "KOOP",
       "llm_confidence": 0.3,
       "llm_reden": "Rule-based fallback: alle LLM agents gefaald."
-    },
-    "DOGE-EUR": {
-      "units": 1720.98614212,
-      "entry_px": 0.050988,
-      "stop_px": 0.05053998722290723,
-      "trail_high": 0.053533,
-      "invest": 87.9255,
-      "entry_ts": "2026-11-29T09:37:23.643533+00:00",
-      "entry_fng": 11,
-      "entry_rsi": 43.97,
-      "size_pct": 30.0,
-      "llm_beslissing": "KOOP",
-      "llm_confidence": 0.3,
-      "llm_reden": "Rule-based fallback: alle LLM agents gefaald."
     }
   },
-  "cooldown_tickers": [],
-  "total_trades": 4,
-  "wins": 2,
-  "gross_win": 5.6920822676805995,
+  "cooldown_tickers": [
+    "SOL-EUR",
+    "DOGE-EUR"
+  ],
+  "total_trades": 6,
+  "wins": 4,
+  "gross_win": 21.99515092638271,
   "gross_loss": 3.6642542590807254,
-  "win_rate": 50.0,
-  "profit_factor": 1.5534,
-  "total_return_pct": 2.0032,
-  "portfolio_total": 510.016,
-  "open_positions_value": 304.8565,
+  "win_rate": 66.6667,
+  "profit_factor": 6.0026,
+  "total_return_pct": 4.1098,
+  "portfolio_total": 520.5489,
+  "open_positions_value": 88.2532,
   "trades": [
     {
       "timestamp": "2026-11-20T17:39:42.708076+00:00",
@@ -213,6 +188,36 @@
       "llm_beslissing": "KOOP",
       "llm_confidence": 0.3,
       "llm_reden": "Rule-based fallback: alle LLM agents gefaald."
+    },
+    {
+      "timestamp": "2026-12-01T02:52:53.457075+00:00",
+      "ticker": "SOL-EUR",
+      "action": "SELL",
+      "price": 67.708,
+      "position_size_pct": 24.58,
+      "position_size_eur": 122.9077,
+      "entry_price": 62.916,
+      "exit_price": 67.708,
+      "pnl_pct": 7.1865,
+      "pnl_eur": 8.8327,
+      "exit_reason": "rsi_exit:65",
+      "entry_fng": 13,
+      "exit_fng": 12
+    },
+    {
+      "timestamp": "2026-12-01T02:52:53.457075+00:00",
+      "ticker": "DOGE-EUR",
+      "action": "SELL",
+      "price": 0.055542,
+      "position_size_pct": 17.59,
+      "position_size_eur": 87.9255,
+      "entry_price": 0.050988,
+      "exit_price": 0.055542,
+      "pnl_pct": 8.4962,
+      "pnl_eur": 7.4703,
+      "exit_reason": "rsi_exit:72",
+      "entry_fng": 11,
+      "exit_fng": 12
     }
   ],
   "signals": [
