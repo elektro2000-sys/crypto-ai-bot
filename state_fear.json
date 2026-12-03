@@ -1,27 +1,40 @@
 {
   "bot_id": "fear",
-  "capital_eur": 347.55384756594134,
+  "capital_eur": 240.51113764522245,
   "open_positions": {
-    "BTC-EUR": {
-      "units": 0.00275428,
-      "entry_px": 53972.0,
-      "stop_px": 53363.96571461144,
-      "trail_high": 56246.0,
-      "invest": 148.9516,
-      "entry_ts": "2026-11-25T02:01:47.704275+00:00",
+    "ETH-EUR": {
+      "units": 0.10038952,
+      "entry_px": 1463.87,
+      "stop_px": 1365.548962,
+      "trail_high": 1463.87,
+      "invest": 147.2517,
+      "entry_ts": "2026-12-03T07:07:22.888065+00:00",
       "entry_fng": 13,
-      "entry_rsi": 39.37,
+      "entry_rsi": 35.32,
+      "size_pct": 30.0
+    },
+    "DOGE-EUR": {
+      "units": 1992.37003107,
+      "entry_px": 0.051632,
+      "stop_px": 0.048344,
+      "trail_high": 0.051632,
+      "invest": 103.0762,
+      "entry_ts": "2026-12-03T07:07:22.888065+00:00",
+      "entry_fng": 13,
+      "entry_rsi": 37.53,
       "size_pct": 30.0
     }
   },
-  "cooldown_tickers": [],
-  "total_trades": 4,
+  "cooldown_tickers": [
+    "BTC-EUR"
+  ],
+  "total_trades": 5,
   "wins": 2,
   "gross_win": 19.49673229075554,
-  "gross_loss": 22.991347182288393,
-  "win_rate": 50.0,
-  "profit_factor": 0.848,
-  "total_return_pct": -0.2852,
+  "gross_loss": 28.658041689408392,
+  "win_rate": 40.0,
+  "profit_factor": 0.6803,
+  "total_return_pct": -1.9323,
   "trades": [
     {
       "timestamp": "2026-11-19T21:30:32.239902+00:00",
@@ -137,6 +150,43 @@
       "entry_price": 53972.0,
       "entry_fng": 13,
       "entry_rsi": 39.37
+    },
+    {
+      "timestamp": "2026-12-03T07:07:22.887954+00:00",
+      "ticker": "BTC-EUR",
+      "action": "SELL",
+      "price": 52127.0,
+      "position_size_pct": 29.79,
+      "position_size_eur": 148.9516,
+      "entry_price": 53972.0,
+      "exit_price": 52127.0,
+      "pnl_pct": -3.8044,
+      "pnl_eur": -5.6667,
+      "exit_reason": "trail_stop",
+      "entry_fng": 13,
+      "exit_fng": 13
+    },
+    {
+      "timestamp": "2026-12-03T07:07:22.888065+00:00",
+      "ticker": "ETH-EUR",
+      "action": "BUY",
+      "price": 1463.87,
+      "position_size_pct": 30.0,
+      "position_size_eur": 147.2517,
+      "entry_price": 1463.87,
+      "entry_fng": 13,
+      "entry_rsi": 35.32
+    },
+    {
+      "timestamp": "2026-12-03T07:07:22.888065+00:00",
+      "ticker": "DOGE-EUR",
+      "action": "BUY",
+      "price": 0.051632,
+      "position_size_pct": 30.0,
+      "position_size_eur": 103.0762,
+      "entry_price": 0.051632,
+      "entry_fng": 13,
+      "entry_rsi": 37.53
     }
   ],
   "signals": [
@@ -189,8 +239,28 @@
       "invest": 148.9516,
       "size_pct": 30.0,
       "stop_px": 50525.014695
+    },
+    {
+      "timestamp": "2026-12-03T07:07:22.888065+00:00",
+      "ticker": "ETH-EUR",
+      "fng": 13,
+      "rsi": 35.32,
+      "atr": 32.773679,
+      "invest": 147.2517,
+      "size_pct": 30.0,
+      "stop_px": 1365.548962
+    },
+    {
+      "timestamp": "2026-12-03T07:07:22.888065+00:00",
+      "ticker": "DOGE-EUR",
+      "fng": 13,
+      "rsi": 37.53,
+      "atr": 0.001096,
+      "invest": 103.0762,
+      "size_pct": 30.0,
+      "stop_px": 0.048344
     }
   ],
-  "portfolio_total": 498.5738,
-  "open_positions_value": 151.0199
+  "portfolio_total": 490.3384,
+  "open_positions_value": 249.8273
 }
