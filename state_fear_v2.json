@@ -20,7 +20,7 @@
       "units": 1.74727073,
       "entry_px": 61.8,
       "stop_px": 57.395866,
-      "trail_high": 61.8,
+      "trail_high": 62.356,
       "invest": 108.1977,
       "entry_ts": "2026-12-03T07:07:50.870738+00:00",
       "entry_fng": 13,
@@ -52,9 +52,9 @@
   "gross_loss": 6.768353430640732,
   "win_rate": 57.1429,
   "profit_factor": 3.2497,
-  "total_return_pct": 2.4365,
-  "portfolio_total": 512.1826,
-  "open_positions_value": 335.4597,
+  "total_return_pct": 2.8748,
+  "portfolio_total": 514.3742,
+  "open_positions_value": 337.6512,
   "trades": [
     {
       "timestamp": "2026-11-20T17:39:42.708076+00:00",
