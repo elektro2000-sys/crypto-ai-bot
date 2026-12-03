@@ -25,16 +25,14 @@
       "size_pct": 30.0
     }
   },
-  "cooldown_tickers": [
-    "BTC-EUR"
-  ],
+  "cooldown_tickers": [],
   "total_trades": 5,
   "wins": 2,
   "gross_win": 19.49673229075554,
   "gross_loss": 28.658041689408392,
   "win_rate": 40.0,
   "profit_factor": 0.6803,
-  "total_return_pct": -1.9323,
+  "total_return_pct": -3.9199,
   "trades": [
     {
       "timestamp": "2026-11-19T21:30:32.239902+00:00",
@@ -261,6 +259,6 @@
       "stop_px": 0.048344
     }
   ],
-  "portfolio_total": 490.3384,
-  "open_positions_value": 249.8273
+  "portfolio_total": 480.4007,
+  "open_positions_value": 239.8896
 }
