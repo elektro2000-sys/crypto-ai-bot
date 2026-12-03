@@ -45,18 +45,16 @@
       "llm_reden": "Rule-based fallback: alle LLM agents gefaald."
     }
   },
-  "cooldown_tickers": [
-    "BTC-EUR"
-  ],
+  "cooldown_tickers": [],
   "total_trades": 7,
   "wins": 4,
   "gross_win": 21.99515092638271,
   "gross_loss": 6.768353430640732,
   "win_rate": 57.1429,
   "profit_factor": 3.2497,
-  "total_return_pct": 2.9101,
-  "portfolio_total": 514.5503,
-  "open_positions_value": 337.8273,
+  "total_return_pct": 0.1578,
+  "portfolio_total": 500.7888,
+  "open_positions_value": 324.0659,
   "trades": [
     {
       "timestamp": "2026-11-20T17:39:42.708076+00:00",
