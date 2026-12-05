@@ -1,35 +1,7 @@
 {
   "bot_id": "fear_v2",
-  "capital_eur": 193.0581392418326,
+  "capital_eur": 273.75885634844366,
   "open_positions": {
-    "ETH-EUR": {
-      "units": 0.10537756,
-      "entry_px": 1463.87,
-      "stop_px": 1377.0537626555204,
-      "trail_high": 1517.58,
-      "invest": 154.5682,
-      "entry_ts": "2026-12-03T07:07:50.870738+00:00",
-      "entry_fng": 13,
-      "entry_rsi": 35.32,
-      "size_pct": 30.0,
-      "llm_beslissing": "KOOP",
-      "llm_confidence": 0.3,
-      "llm_reden": "Rule-based fallback: alle LLM agents gefaald."
-    },
-    "DOGE-EUR": {
-      "units": 1463.95514358,
-      "entry_px": 0.051632,
-      "stop_px": 0.048344,
-      "trail_high": 0.052882,
-      "invest": 75.7384,
-      "entry_ts": "2026-12-03T07:07:50.870738+00:00",
-      "entry_fng": 13,
-      "entry_rsi": 37.53,
-      "size_pct": 30.0,
-      "llm_beslissing": "KOOP",
-      "llm_confidence": 0.3,
-      "llm_reden": "Rule-based fallback: alle LLM agents gefaald."
-    },
     "BTC-EUR": {
       "units": 0.0018506,
       "entry_px": 44620.0,
@@ -43,20 +15,35 @@
       "llm_beslissing": "KOOP",
       "llm_confidence": 0.3,
       "llm_reden": "Rule-based fallback: alle LLM agents gefaald."
+    },
+    "SOL-EUR": {
+      "units": 2.23651629,
+      "entry_px": 52.354,
+      "stop_px": 44.187652,
+      "trail_high": 52.354,
+      "invest": 117.3252,
+      "entry_ts": "2026-12-05T02:14:48.987129+00:00",
+      "entry_fng": 9,
+      "entry_rsi": 24.32,
+      "size_pct": 30.0,
+      "llm_beslissing": "KOOP",
+      "llm_confidence": 0.3,
+      "llm_reden": "Rule-based fallback: alle LLM agents gefaald."
     }
   },
   "cooldown_tickers": [
-    "SOL-EUR"
+    "ETH-EUR",
+    "DOGE-EUR"
   ],
-  "total_trades": 8,
+  "total_trades": 10,
   "wins": 4,
   "gross_win": 21.99515092638271,
-  "gross_loss": 15.891692016552089,
-  "win_rate": 50.0,
-  "profit_factor": 1.3841,
-  "total_return_pct": -1.1037,
-  "portfolio_total": 494.4817,
-  "open_positions_value": 301.4236,
+  "gross_loss": 48.17234469113058,
+  "win_rate": 40.0,
+  "profit_factor": 0.4566,
+  "total_return_pct": -6.5312,
+  "portfolio_total": 467.344,
+  "open_positions_value": 193.5851,
   "trades": [
     {
       "timestamp": "2026-11-20T17:39:42.708076+00:00",
@@ -328,6 +315,50 @@
       "entry_price": 44620.0,
       "entry_fng": 6,
       "entry_rsi": 26.21,
+      "llm_beslissing": "KOOP",
+      "llm_confidence": 0.3,
+      "llm_reden": "Rule-based fallback: alle LLM agents gefaald."
+    },
+    {
+      "timestamp": "2026-12-05T02:14:48.986949+00:00",
+      "ticker": "ETH-EUR",
+      "action": "SELL",
+      "price": 1295.36,
+      "position_size_pct": 30.91,
+      "position_size_eur": 154.5682,
+      "entry_price": 1463.87,
+      "exit_price": 1295.36,
+      "pnl_pct": -11.8649,
+      "pnl_eur": -18.3393,
+      "exit_reason": "trail_stop",
+      "entry_fng": 13,
+      "exit_fng": 9
+    },
+    {
+      "timestamp": "2026-12-05T02:14:48.986949+00:00",
+      "ticker": "DOGE-EUR",
+      "action": "SELL",
+      "price": 0.042297,
+      "position_size_pct": 15.15,
+      "position_size_eur": 75.7384,
+      "entry_price": 0.051632,
+      "exit_price": 0.042297,
+      "pnl_pct": -18.4072,
+      "pnl_eur": -13.9413,
+      "exit_reason": "trail_stop",
+      "entry_fng": 13,
+      "exit_fng": 9
+    },
+    {
+      "timestamp": "2026-12-05T02:14:48.987129+00:00",
+      "ticker": "SOL-EUR",
+      "action": "BUY",
+      "price": 52.354,
+      "position_size_pct": 30.0,
+      "position_size_eur": 117.3252,
+      "entry_price": 52.354,
+      "entry_fng": 9,
+      "entry_rsi": 24.32,
       "llm_beslissing": "KOOP",
       "llm_confidence": 0.3,
       "llm_reden": "Rule-based fallback: alle LLM agents gefaald."
@@ -935,6 +966,19 @@
       "invest": 82.7392,
       "size_pct": 30.0,
       "stop_px": 39296.133841,
+      "entry_blocked": false,
+      "llm_beslissing": "KOOP",
+      "llm_confidence": 0.3
+    },
+    {
+      "timestamp": "2026-12-05T02:14:48.987129+00:00",
+      "ticker": "SOL-EUR",
+      "fng": 9,
+      "rsi": 24.32,
+      "atr": 2.722116,
+      "invest": 117.3252,
+      "size_pct": 30.0,
+      "stop_px": 44.187652,
       "entry_blocked": false,
       "llm_beslissing": "KOOP",
       "llm_confidence": 0.3
