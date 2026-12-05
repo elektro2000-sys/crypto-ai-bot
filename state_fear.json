@@ -1,30 +1,38 @@
 {
   "bot_id": "fear",
-  "capital_eur": 272.5280682447475,
+  "capital_eur": 163.5168409468485,
   "open_positions": {
     "BTC-EUR": {
       "units": 0.0043841,
       "entry_px": 41359.0,
-      "stop_px": 34731.614074,
-      "trail_high": 41359.0,
+      "stop_px": 35136.49878718448,
+      "trail_high": 41544.0,
       "invest": 181.6854,
       "entry_ts": "2026-12-05T02:13:06.978890+00:00",
       "entry_fng": 9,
       "entry_rsi": 21.15,
       "size_pct": 40.0
+    },
+    "DOGE-EUR": {
+      "units": 2529.54509157,
+      "entry_px": 0.043009,
+      "stop_px": 0.036546,
+      "trail_high": 0.043009,
+      "invest": 109.0112,
+      "entry_ts": "2026-12-05T05:38:15.893569+00:00",
+      "entry_fng": 9,
+      "entry_rsi": 26.51,
+      "size_pct": 40.0
     }
   },
-  "cooldown_tickers": [
-    "ETH-EUR",
-    "DOGE-EUR"
-  ],
+  "cooldown_tickers": [],
   "total_trades": 7,
   "wins": 2,
   "gross_win": 19.49673229075554,
   "gross_loss": 65.28364414665782,
   "win_rate": 28.5714,
   "profit_factor": 0.2986,
-  "total_return_pct": -9.23,
+  "total_return_pct": -9.1114,
   "trades": [
     {
       "timestamp": "2026-11-19T21:30:32.239902+00:00",
@@ -218,6 +226,17 @@
       "entry_price": 41359.0,
       "entry_fng": 9,
       "entry_rsi": 21.15
+    },
+    {
+      "timestamp": "2026-12-05T05:38:15.893569+00:00",
+      "ticker": "DOGE-EUR",
+      "action": "BUY",
+      "price": 0.043009,
+      "position_size_pct": 40.0,
+      "position_size_eur": 109.0112,
+      "entry_price": 0.043009,
+      "entry_fng": 9,
+      "entry_rsi": 26.51
     }
   ],
   "signals": [
@@ -300,8 +319,18 @@
       "invest": 181.6854,
       "size_pct": 40.0,
       "stop_px": 34731.614074
+    },
+    {
+      "timestamp": "2026-12-05T05:38:15.893569+00:00",
+      "ticker": "DOGE-EUR",
+      "fng": 9,
+      "rsi": 26.51,
+      "atr": 0.002154,
+      "invest": 109.0112,
+      "size_pct": 40.0,
+      "stop_px": 0.036546
     }
   ],
-  "portfolio_total": 453.8501,
-  "open_positions_value": 181.322
+  "portfolio_total": 454.4431,
+  "open_positions_value": 290.9263
 }
