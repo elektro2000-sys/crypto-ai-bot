@@ -1,12 +1,12 @@
 {
-  "timestamp": "2026-12-06T13:53:11Z",
+  "timestamp": "2026-12-06T17:30:56Z",
   "markt_label": "extreme angst",
   "fng": {
     "score": 8,
     "label": "Extreme Fear",
     "trend": "dalend"
   },
-  "redenering": "FNG 8 dalend, bear bescherming actief (52% bear laatste 7d), 6 bear regimes.",
+  "redenering": "FNG 8 dalend, bear bescherming actief (55% bear laatste 7d), 6 bear regimes.",
   "actieve_bots": [
     "fear",
     "fear_v2"
@@ -37,20 +37,10 @@
   "regime_summary": {
     "bull_count": 0,
     "bear_count": 6,
-    "atr_ratio": 1.083,
-    "bear_pct_7d": 0.524
+    "atr_ratio": 1.016,
+    "bear_pct_7d": 0.548
   },
   "regime_history": [
-    {
-      "ts": "2026-11-28T09:38:50Z",
-      "recommended_active": [
-        "fear"
-      ],
-      "bear_regimes": 1,
-      "bull_regimes": 2,
-      "fng": 10,
-      "atr_ratio": 0.87
-    },
     {
       "ts": "2026-11-28T13:52:44Z",
       "recommended_active": [
@@ -540,6 +530,16 @@
       "bull_regimes": 0,
       "fng": 8,
       "atr_ratio": 1.083
+    },
+    {
+      "ts": "2026-12-06T17:30:56Z",
+      "recommended_active": [
+        "fear"
+      ],
+      "bear_regimes": 6,
+      "bull_regimes": 0,
+      "fng": 8,
+      "atr_ratio": 1.016
     }
   ]
 }
