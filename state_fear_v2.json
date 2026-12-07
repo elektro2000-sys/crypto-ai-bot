@@ -5,8 +5,8 @@
     "SOL-EUR": {
       "units": 2.23651629,
       "entry_px": 52.354,
-      "stop_px": 50.418601118937616,
-      "trail_high": 57.573,
+      "stop_px": 51.397110927584954,
+      "trail_high": 57.904,
       "invest": 117.3252,
       "entry_ts": "2026-12-05T02:14:48.987129+00:00",
       "entry_fng": 9,
@@ -19,8 +19,8 @@
     "ETH-EUR": {
       "units": 0.06288237,
       "entry_px": 1303.44,
-      "stop_px": 1213.050642586349,
-      "trail_high": 1369.28,
+      "stop_px": 1235.742586462906,
+      "trail_high": 1386.71,
       "invest": 82.1277,
       "entry_ts": "2026-12-05T05:39:52.750022+00:00",
       "entry_fng": 9,
@@ -33,8 +33,8 @@
     "DOGE-EUR": {
       "units": 1966.14703986,
       "entry_px": 0.040111,
-      "stop_px": 0.0404767052829649,
-      "trail_high": 0.045918,
+      "stop_px": 0.041255593680319974,
+      "trail_high": 0.046493,
       "invest": 79.0222,
       "entry_ts": "2026-12-05T13:52:23.354140+00:00",
       "entry_fng": 9,
@@ -52,9 +52,9 @@
   "gross_loss": 59.135567026730584,
   "win_rate": 36.3636,
   "profit_factor": 0.3719,
-  "total_return_pct": -2.5255,
-  "portfolio_total": 487.3726,
-  "open_positions_value": 302.9876,
+  "total_return_pct": -1.5,
+  "portfolio_total": 492.5,
+  "open_positions_value": 308.1149,
   "trades": [
     {
       "timestamp": "2026-11-20T17:39:42.708076+00:00",
