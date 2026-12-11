@@ -1,12 +1,12 @@
 {
-  "timestamp": "2026-12-11T06:25:10Z",
+  "timestamp": "2026-12-11T10:28:33Z",
   "markt_label": "extreme angst",
   "fng": {
     "score": 5,
     "label": "Extreme Fear",
     "trend": "stable"
   },
-  "redenering": "FNG 5 stable, bear bescherming actief (55% bear laatste 7d).",
+  "redenering": "FNG 5 stable, bear bescherming actief (52% bear laatste 7d), 4 bull regimes.",
   "actieve_bots": [
     "fear",
     "fear_v2"
@@ -30,27 +30,17 @@
     "BTC-EUR": "neutraal",
     "ETH-EUR": "bull",
     "SOL-EUR": "neutraal",
-    "DOGE-EUR": "neutraal",
+    "DOGE-EUR": "bull",
     "AVAX-EUR": "bull",
-    "ADA-EUR": "neutraal"
+    "ADA-EUR": "bull"
   },
   "regime_summary": {
-    "bull_count": 2,
+    "bull_count": 4,
     "bear_count": 0,
-    "atr_ratio": 0.859,
-    "bear_pct_7d": 0.548
+    "atr_ratio": 0.867,
+    "bear_pct_7d": 0.524
   },
   "regime_history": [
-    {
-      "ts": "2026-12-03T03:21:46Z",
-      "recommended_active": [
-        "fear"
-      ],
-      "bear_regimes": 1,
-      "bull_regimes": 1,
-      "fng": 13,
-      "atr_ratio": 0.961
-    },
     {
       "ts": "2026-12-03T07:11:31Z",
       "recommended_active": [
@@ -540,6 +530,16 @@
       "bull_regimes": 2,
       "fng": 5,
       "atr_ratio": 0.859
+    },
+    {
+      "ts": "2026-12-11T10:28:33Z",
+      "recommended_active": [
+        "fear"
+      ],
+      "bear_regimes": 0,
+      "bull_regimes": 4,
+      "fng": 5,
+      "atr_ratio": 0.867
     }
   ]
 }
