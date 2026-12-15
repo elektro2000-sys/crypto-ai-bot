@@ -33,8 +33,8 @@
     "BTC-EUR": {
       "units": 0.00217458,
       "entry_px": 41130.0,
-      "stop_px": 38596.773231,
-      "trail_high": 41130.0,
+      "stop_px": 39379.09554712467,
+      "trail_high": 42111.0,
       "invest": 89.6198,
       "entry_ts": "2026-12-15T06:24:43.086116+00:00",
       "entry_fng": 5,
@@ -45,18 +45,16 @@
       "llm_reden": "Rule-based fallback: alle LLM agents gefaald."
     }
   },
-  "cooldown_tickers": [
-    "SOL-EUR"
-  ],
+  "cooldown_tickers": [],
   "total_trades": 12,
   "wins": 4,
   "gross_win": 21.99515092638271,
   "gross_loss": 62.11321519576399,
   "win_rate": 33.3333,
   "profit_factor": 0.3541,
-  "total_return_pct": -7.8821,
-  "portfolio_total": 460.5895,
-  "open_positions_value": 251.4766,
+  "total_return_pct": -7.2854,
+  "portfolio_total": 463.5732,
+  "open_positions_value": 254.4603,
   "trades": [
     {
       "timestamp": "2026-11-20T17:39:42.708076+00:00",
