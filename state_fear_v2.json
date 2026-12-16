@@ -33,8 +33,8 @@
     "DOGE-EUR": {
       "units": 2087.84916275,
       "entry_px": 0.040153,
-      "stop_px": 0.037395,
-      "trail_high": 0.040153,
+      "stop_px": 0.03793072467736862,
+      "trail_high": 0.040696,
       "invest": 84.0014,
       "entry_ts": "2026-12-16T17:18:39.304097+00:00",
       "entry_fng": 6,
@@ -45,18 +45,16 @@
       "llm_reden": "Rule-based fallback: alle LLM agents gefaald."
     }
   },
-  "cooldown_tickers": [
-    "ETH-EUR"
-  ],
+  "cooldown_tickers": [],
   "total_trades": 14,
   "wins": 5,
   "gross_win": 23.449295979244877,
   "gross_loss": 66.94857677824281,
   "win_rate": 35.7143,
   "profit_factor": 0.3503,
-  "total_return_pct": -9.4683,
-  "portfolio_total": 452.6584,
-  "open_positions_value": 256.6551,
+  "total_return_pct": -8.7808,
+  "portfolio_total": 456.0959,
+  "open_positions_value": 260.0926,
   "trades": [
     {
       "timestamp": "2026-11-20T17:39:42.708076+00:00",
