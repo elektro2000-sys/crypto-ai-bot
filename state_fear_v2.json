@@ -33,8 +33,8 @@
     "SOL-EUR": {
       "units": 1.69939228,
       "entry_px": 51.02,
-      "stop_px": 47.676926,
-      "trail_high": 51.02,
+      "stop_px": 48.78188517286129,
+      "trail_high": 52.084,
       "invest": 86.8767,
       "entry_ts": "2026-12-16T01:47:24.554977+00:00",
       "entry_fng": 6,
@@ -45,18 +45,16 @@
       "llm_reden": "Rule-based fallback: alle LLM agents gefaald."
     }
   },
-  "cooldown_tickers": [
-    "DOGE-EUR"
-  ],
+  "cooldown_tickers": [],
   "total_trades": 13,
   "wins": 5,
   "gross_win": 23.449295979244877,
   "gross_loss": 62.11321519576399,
   "win_rate": 38.4615,
   "profit_factor": 0.3775,
-  "total_return_pct": -7.9781,
-  "portfolio_total": 460.1095,
-  "open_positions_value": 257.3971,
+  "total_return_pct": -7.0356,
+  "portfolio_total": 464.8221,
+  "open_positions_value": 262.1097,
   "trades": [
     {
       "timestamp": "2026-11-20T17:39:42.708076+00:00",
