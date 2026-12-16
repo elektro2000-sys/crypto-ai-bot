@@ -14,16 +14,14 @@
       "size_pct": 40.0
     }
   },
-  "cooldown_tickers": [
-    "DOGE-EUR"
-  ],
+  "cooldown_tickers": [],
   "total_trades": 9,
   "wins": 3,
   "gross_win": 23.26855859735555,
   "gross_loss": 70.29362159085748,
   "win_rate": 33.3333,
   "profit_factor": 0.331,
-  "total_return_pct": -9.9607,
+  "total_return_pct": -9.7109,
   "trades": [
     {
       "timestamp": "2026-11-19T21:30:32.239902+00:00",
@@ -373,6 +371,6 @@
       "stop_px": 49.967095
     }
   ],
-  "portfolio_total": 450.1965,
-  "open_positions_value": 62.628
+  "portfolio_total": 451.4456,
+  "open_positions_value": 63.8771
 }
