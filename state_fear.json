@@ -1,18 +1,7 @@
 {
   "bot_id": "fear",
-  "capital_eur": 283.5672935747091,
+  "capital_eur": 387.56854337384357,
   "open_positions": {
-    "DOGE-EUR": {
-      "units": 2529.54509157,
-      "entry_px": 0.043009,
-      "stop_px": 0.041255593680319974,
-      "trail_high": 0.046493,
-      "invest": 109.0112,
-      "entry_ts": "2026-12-05T05:38:15.893569+00:00",
-      "entry_fng": 9,
-      "entry_rsi": 26.51,
-      "size_pct": 40.0
-    },
     "SOL-EUR": {
       "units": 1.22703716,
       "entry_px": 53.198,
@@ -25,14 +14,16 @@
       "size_pct": 40.0
     }
   },
-  "cooldown_tickers": [],
-  "total_trades": 8,
+  "cooldown_tickers": [
+    "DOGE-EUR"
+  ],
+  "total_trades": 9,
   "wins": 3,
   "gross_win": 23.26855859735555,
-  "gross_loss": 65.28364414665782,
-  "win_rate": 37.5,
-  "profit_factor": 0.3564,
-  "total_return_pct": -9.4807,
+  "gross_loss": 70.29362159085748,
+  "win_rate": 33.3333,
+  "profit_factor": 0.331,
+  "total_return_pct": -9.9607,
   "trades": [
     {
       "timestamp": "2026-11-19T21:30:32.239902+00:00",
@@ -263,6 +254,21 @@
       "exit_reason": "trail_stop",
       "entry_fng": 9,
       "exit_fng": 5
+    },
+    {
+      "timestamp": "2026-12-16T01:46:38.626836+00:00",
+      "ticker": "DOGE-EUR",
+      "action": "SELL",
+      "price": 0.041197,
+      "position_size_pct": 21.8,
+      "position_size_eur": 109.0112,
+      "entry_price": 0.043009,
+      "exit_price": 0.041197,
+      "pnl_pct": -4.5958,
+      "pnl_eur": -5.01,
+      "exit_reason": "trail_stop",
+      "entry_fng": 9,
+      "exit_fng": 6
     }
   ],
   "signals": [
@@ -367,6 +373,6 @@
       "stop_px": 49.967095
     }
   ],
-  "portfolio_total": 452.5966,
-  "open_positions_value": 169.0293
+  "portfolio_total": 450.1965,
+  "open_positions_value": 62.628
 }
