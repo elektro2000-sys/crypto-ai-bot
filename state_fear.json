@@ -5,8 +5,8 @@
     "DOGE-EUR": {
       "units": 3792.18516422,
       "entry_px": 0.040799,
-      "stop_px": 0.039647138912683524,
-      "trail_high": 0.042388,
+      "stop_px": 0.0401313738964506,
+      "trail_high": 0.042811,
       "invest": 155.0274,
       "entry_ts": "2026-12-16T13:38:53.531325+00:00",
       "entry_fng": 6,
@@ -16,8 +16,8 @@
     "SOL-EUR": {
       "units": 2.32820723,
       "entry_px": 50.422,
-      "stop_px": 49.29948807879315,
-      "trail_high": 52.649,
+      "stop_px": 49.81650934358876,
+      "trail_high": 53.158,
       "invest": 117.6281,
       "entry_ts": "2026-12-16T21:21:22.042077+00:00",
       "entry_fng": 6,
@@ -32,7 +32,7 @@
   "gross_loss": 74.17118068854589,
   "win_rate": 30.0,
   "profit_factor": 0.3137,
-  "total_return_pct": -8.0474,
+  "total_return_pct": -7.4895,
   "trades": [
     {
       "timestamp": "2026-11-19T21:30:32.239902+00:00",
@@ -439,6 +439,6 @@
       "stop_px": 47.002032
     }
   ],
-  "portfolio_total": 459.7631,
-  "open_positions_value": 283.3209
+  "portfolio_total": 462.5523,
+  "open_positions_value": 286.1101
 }
