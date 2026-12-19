@@ -2,10 +2,7 @@
   "bot_id": "fear",
   "capital_eur": 481.97660905025475,
   "open_positions": {},
-  "cooldown_tickers": [
-    "DOGE-EUR",
-    "SOL-EUR"
-  ],
+  "cooldown_tickers": [],
   "total_trades": 12,
   "wins": 5,
   "gross_win": 56.14744728295989,
