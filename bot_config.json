@@ -1,12 +1,12 @@
 {
-  "timestamp": "2026-12-20T23:57:57Z",
+  "timestamp": "2026-12-21T06:30:14Z",
   "markt_label": "extreme angst",
   "fng": {
-    "score": 13,
+    "score": 14,
     "label": "Extreme Fear",
     "trend": "stijgend"
   },
-  "redenering": "FNG 13 stijgend, 6 bull regimes.",
+  "redenering": "FNG 14 stijgend, 6 bull regimes.",
   "actieve_bots": [
     "fear",
     "fear_v2"
@@ -37,20 +37,10 @@
   "regime_summary": {
     "bull_count": 6,
     "bear_count": 0,
-    "atr_ratio": 0.93,
+    "atr_ratio": 0.926,
     "bear_pct_7d": 0.31
   },
   "regime_history": [
-    {
-      "ts": "2026-12-12T06:15:07Z",
-      "recommended_active": [
-        "fear"
-      ],
-      "bear_regimes": 0,
-      "bull_regimes": 5,
-      "fng": 7,
-      "atr_ratio": 0.795
-    },
     {
       "ts": "2026-12-12T10:03:04Z",
       "recommended_active": [
@@ -540,6 +530,16 @@
       "bull_regimes": 6,
       "fng": 13,
       "atr_ratio": 0.93
+    },
+    {
+      "ts": "2026-12-21T06:30:14Z",
+      "recommended_active": [
+        "fear"
+      ],
+      "bear_regimes": 0,
+      "bull_regimes": 6,
+      "fng": 14,
+      "atr_ratio": 0.926
     }
   ]
 }
