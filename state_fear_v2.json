@@ -1,6 +1,6 @@
 {
   "bot_id": "fear_v2",
-  "capital_eur": 271.27751997168207,
+  "capital_eur": 189.89426398017747,
   "open_positions": {
     "BTC-EUR": {
       "units": 0.00217458,
@@ -29,6 +29,20 @@
       "llm_beslissing": "KOOP",
       "llm_confidence": 0.3,
       "llm_reden": "Rule-based fallback: alle LLM agents gefaald."
+    },
+    "ETH-EUR": {
+      "units": 0.05914903,
+      "entry_px": 1373.15,
+      "stop_px": 1272.073028,
+      "trail_high": 1373.15,
+      "invest": 81.3833,
+      "entry_ts": "2026-12-22T12:08:24.585077+00:00",
+      "entry_fng": 12,
+      "entry_rsi": 44.87,
+      "size_pct": 30.0,
+      "llm_beslissing": "KOOP",
+      "llm_confidence": 0.3,
+      "llm_reden": "Rule-based fallback: alle LLM agents gefaald."
     }
   },
   "cooldown_tickers": [],
@@ -38,9 +52,9 @@
   "gross_loss": 66.94857677824281,
   "win_rate": 43.75,
   "profit_factor": 0.6588,
-  "total_return_pct": -3.9579,
-  "portfolio_total": 480.2103,
-  "open_positions_value": 208.9328,
+  "total_return_pct": -4.218,
+  "portfolio_total": 478.9099,
+  "open_positions_value": 289.0156,
   "trades": [
     {
       "timestamp": "2026-11-20T17:39:42.708076+00:00",
@@ -530,6 +544,20 @@
       "entry_price": 53.585,
       "entry_fng": 14,
       "entry_rsi": 42.43,
+      "llm_beslissing": "KOOP",
+      "llm_confidence": 0.3,
+      "llm_reden": "Rule-based fallback: alle LLM agents gefaald."
+    },
+    {
+      "timestamp": "2026-12-22T12:08:24.585077+00:00",
+      "ticker": "ETH-EUR",
+      "action": "BUY",
+      "price": 1373.15,
+      "position_size_pct": 30.0,
+      "position_size_eur": 81.3833,
+      "entry_price": 1373.15,
+      "entry_fng": 12,
+      "entry_rsi": 44.87,
       "llm_beslissing": "KOOP",
       "llm_confidence": 0.3,
       "llm_reden": "Rule-based fallback: alle LLM agents gefaald."
@@ -1228,6 +1256,19 @@
       "invest": 116.2618,
       "size_pct": 30.0,
       "stop_px": 50.236742,
+      "entry_blocked": false,
+      "llm_beslissing": "KOOP",
+      "llm_confidence": 0.3
+    },
+    {
+      "timestamp": "2026-12-22T12:08:24.585077+00:00",
+      "ticker": "ETH-EUR",
+      "fng": 12,
+      "rsi": 44.87,
+      "atr": 33.692324,
+      "invest": 81.3833,
+      "size_pct": 30.0,
+      "stop_px": 1272.073028,
       "entry_blocked": false,
       "llm_beslissing": "KOOP",
       "llm_confidence": 0.3
