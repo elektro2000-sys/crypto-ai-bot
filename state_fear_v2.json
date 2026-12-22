@@ -19,8 +19,8 @@
     "SOL-EUR": {
       "units": 2.16533117,
       "entry_px": 53.585,
-      "stop_px": 50.236742,
-      "trail_high": 53.585,
+      "stop_px": 50.566029071951625,
+      "trail_high": 53.935,
       "invest": 116.2618,
       "entry_ts": "2026-12-21T18:14:32.308981+00:00",
       "entry_fng": 14,
@@ -38,9 +38,9 @@
   "gross_loss": 66.94857677824281,
   "win_rate": 43.75,
   "profit_factor": 0.6588,
-  "total_return_pct": -4.32,
-  "portfolio_total": 478.3999,
-  "open_positions_value": 207.1224,
+  "total_return_pct": -3.9579,
+  "portfolio_total": 480.2103,
+  "open_positions_value": 208.9328,
   "trades": [
     {
       "timestamp": "2026-11-20T17:39:42.708076+00:00",
