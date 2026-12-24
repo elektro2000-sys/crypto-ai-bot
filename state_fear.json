@@ -5,8 +5,8 @@
     "BTC-EUR": {
       "units": 0.00344483,
       "entry_px": 41890.0,
-      "stop_px": 41352.755164561386,
-      "trail_high": 44429.0,
+      "stop_px": 42588.29831712848,
+      "trail_high": 45169.0,
       "invest": 144.593,
       "entry_ts": "2026-12-21T18:13:45.208073+00:00",
       "entry_fng": 14,
@@ -21,7 +21,7 @@
   "gross_loss": 74.17118068854589,
   "win_rate": 41.6667,
   "profit_factor": 0.757,
-  "total_return_pct": -2.2088,
+  "total_return_pct": -1.4034,
   "trades": [
     {
       "timestamp": "2026-11-19T21:30:32.239902+00:00",
@@ -479,6 +479,6 @@
       "stop_px": 39368.88781
     }
   ],
-  "portfolio_total": 488.9561,
-  "open_positions_value": 151.5725
+  "portfolio_total": 492.9832,
+  "open_positions_value": 155.5995
 }
