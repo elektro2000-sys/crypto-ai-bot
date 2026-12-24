@@ -1,26 +1,12 @@
 {
   "bot_id": "fear_v2",
-  "capital_eur": 189.89426398017747,
+  "capital_eur": 290.0482470153375,
   "open_positions": {
-    "BTC-EUR": {
-      "units": 0.00217458,
-      "entry_px": 41130.0,
-      "stop_px": 42071.24434538201,
-      "trail_high": 44697.0,
-      "invest": 89.6198,
-      "entry_ts": "2026-12-15T06:24:43.086116+00:00",
-      "entry_fng": 5,
-      "entry_rsi": 27.88,
-      "size_pct": 30.0,
-      "llm_beslissing": "KOOP",
-      "llm_confidence": 0.3,
-      "llm_reden": "Rule-based fallback: alle LLM agents gefaald."
-    },
     "SOL-EUR": {
       "units": 2.16533117,
       "entry_px": 53.585,
-      "stop_px": 52.093800025021885,
-      "trail_high": 55.781,
+      "stop_px": 53.70026633325952,
+      "trail_high": 57.455,
       "invest": 116.2618,
       "entry_ts": "2026-12-21T18:14:32.308981+00:00",
       "entry_fng": 14,
@@ -33,8 +19,8 @@
     "ETH-EUR": {
       "units": 0.05914903,
       "entry_px": 1373.15,
-      "stop_px": 1349.7150854892147,
-      "trail_high": 1445.71,
+      "stop_px": 1378.3499786165028,
+      "trail_high": 1475.07,
       "invest": 81.3833,
       "entry_ts": "2026-12-22T12:08:24.585077+00:00",
       "entry_fng": 12,
@@ -45,16 +31,18 @@
       "llm_reden": "Rule-based fallback: alle LLM agents gefaald."
     }
   },
-  "cooldown_tickers": [],
-  "total_trades": 16,
-  "wins": 7,
-  "gross_win": 44.107161877751565,
+  "cooldown_tickers": [
+    "BTC-EUR"
+  ],
+  "total_trades": 17,
+  "wins": 8,
+  "gross_win": 54.64142991291156,
   "gross_loss": 66.94857677824281,
-  "win_rate": 43.75,
-  "profit_factor": 0.6588,
-  "total_return_pct": -1.3224,
-  "portfolio_total": 493.3881,
-  "open_positions_value": 303.4939,
+  "win_rate": 47.0588,
+  "profit_factor": 0.8162,
+  "total_return_pct": 0.3413,
+  "portfolio_total": 501.7063,
+  "open_positions_value": 211.6581,
   "trades": [
     {
       "timestamp": "2026-11-20T17:39:42.708076+00:00",
@@ -561,6 +549,21 @@
       "llm_beslissing": "KOOP",
       "llm_confidence": 0.3,
       "llm_reden": "Rule-based fallback: alle LLM agents gefaald."
+    },
+    {
+      "timestamp": "2026-12-24T15:57:05.601562+00:00",
+      "ticker": "BTC-EUR",
+      "action": "SELL",
+      "price": 46149.0,
+      "position_size_pct": 17.92,
+      "position_size_eur": 89.6198,
+      "entry_price": 41130.0,
+      "exit_price": 46149.0,
+      "pnl_pct": 11.7544,
+      "pnl_eur": 10.5343,
+      "exit_reason": "rsi_exit:69",
+      "entry_fng": 5,
+      "exit_fng": 13
     }
   ],
   "signals": [
