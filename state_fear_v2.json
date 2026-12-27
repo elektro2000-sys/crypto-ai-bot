@@ -1,6 +1,6 @@
 {
   "bot_id": "fear_v2",
-  "capital_eur": 290.0482470153375,
+  "capital_eur": 203.03377291073625,
   "open_positions": {
     "SOL-EUR": {
       "units": 2.16533117,
@@ -29,6 +29,20 @@
       "llm_beslissing": "KOOP",
       "llm_confidence": 0.3,
       "llm_reden": "Rule-based fallback: alle LLM agents gefaald."
+    },
+    "DOGE-EUR": {
+      "units": 1904.81344936,
+      "entry_px": 0.04559,
+      "stop_px": 0.043294,
+      "trail_high": 0.04559,
+      "invest": 87.0145,
+      "entry_ts": "2026-12-27T00:07:15.818500+00:00",
+      "entry_fng": 16,
+      "entry_rsi": 44.51,
+      "size_pct": 30.0,
+      "llm_beslissing": "KOOP",
+      "llm_confidence": 0.3,
+      "llm_reden": "Rule-based fallback: alle LLM agents gefaald."
     }
   },
   "cooldown_tickers": [],
@@ -38,9 +52,9 @@
   "gross_loss": 66.94857677824281,
   "win_rate": 47.0588,
   "profit_factor": 0.8162,
-  "total_return_pct": -0.222,
-  "portfolio_total": 498.8898,
-  "open_positions_value": 208.8415,
+  "total_return_pct": -0.3426,
+  "portfolio_total": 498.2872,
+  "open_positions_value": 295.2534,
   "trades": [
     {
       "timestamp": "2026-11-20T17:39:42.708076+00:00",
@@ -562,6 +576,20 @@
       "exit_reason": "rsi_exit:69",
       "entry_fng": 5,
       "exit_fng": 13
+    },
+    {
+      "timestamp": "2026-12-27T00:07:15.818500+00:00",
+      "ticker": "DOGE-EUR",
+      "action": "BUY",
+      "price": 0.04559,
+      "position_size_pct": 30.0,
+      "position_size_eur": 87.0145,
+      "entry_price": 0.04559,
+      "entry_fng": 16,
+      "entry_rsi": 44.51,
+      "llm_beslissing": "KOOP",
+      "llm_confidence": 0.3,
+      "llm_reden": "Rule-based fallback: alle LLM agents gefaald."
     }
   ],
   "signals": [
@@ -1270,6 +1298,19 @@
       "invest": 81.3833,
       "size_pct": 30.0,
       "stop_px": 1272.073028,
+      "entry_blocked": false,
+      "llm_beslissing": "KOOP",
+      "llm_confidence": 0.3
+    },
+    {
+      "timestamp": "2026-12-27T00:07:15.818500+00:00",
+      "ticker": "DOGE-EUR",
+      "fng": 16,
+      "rsi": 44.51,
+      "atr": 0.000765,
+      "invest": 87.0145,
+      "size_pct": 30.0,
+      "stop_px": 0.043294,
       "entry_blocked": false,
       "llm_beslissing": "KOOP",
       "llm_confidence": 0.3
