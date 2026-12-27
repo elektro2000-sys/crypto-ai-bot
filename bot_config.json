@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-27T00:11:19Z",
+  "timestamp": "2026-12-27T06:40:45Z",
   "markt_label": "extreme angst",
   "fng": {
     "score": 16,
@@ -30,27 +30,17 @@
     "BTC-EUR": "bull",
     "ETH-EUR": "bull",
     "SOL-EUR": "neutraal",
-    "DOGE-EUR": "neutraal",
+    "DOGE-EUR": "bear",
     "AVAX-EUR": "neutraal",
     "ADA-EUR": "neutraal"
   },
   "regime_summary": {
     "bull_count": 2,
-    "bear_count": 0,
-    "atr_ratio": 0.818,
-    "bear_pct_7d": 0.167
+    "bear_count": 1,
+    "atr_ratio": 0.799,
+    "bear_pct_7d": 0.143
   },
   "regime_history": [
-    {
-      "ts": "2026-12-15T10:27:09Z",
-      "recommended_active": [
-        "fear"
-      ],
-      "bear_regimes": 6,
-      "bull_regimes": 0,
-      "fng": 5,
-      "atr_ratio": 1.06
-    },
     {
       "ts": "2026-12-15T14:38:13Z",
       "recommended_active": [
@@ -540,6 +530,16 @@
       "bull_regimes": 2,
       "fng": 16,
       "atr_ratio": 0.818
+    },
+    {
+      "ts": "2026-12-27T06:40:45Z",
+      "recommended_active": [
+        "fear"
+      ],
+      "bear_regimes": 1,
+      "bull_regimes": 2,
+      "fng": 16,
+      "atr_ratio": 0.799
     }
   ]
 }
