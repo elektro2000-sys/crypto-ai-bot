@@ -31,18 +31,16 @@
       "llm_reden": "Rule-based fallback: alle LLM agents gefaald."
     }
   },
-  "cooldown_tickers": [
-    "ETH-EUR"
-  ],
+  "cooldown_tickers": [],
   "total_trades": 18,
   "wins": 9,
   "gross_win": 64.73278528995493,
   "gross_loss": 66.94857677824281,
   "win_rate": 50.0,
   "profit_factor": 0.9669,
-  "total_return_pct": 1.0578,
-  "portfolio_total": 505.2891,
-  "open_positions_value": 210.7807,
+  "total_return_pct": -0.0838,
+  "portfolio_total": 499.581,
+  "open_positions_value": 205.0726,
   "trades": [
     {
       "timestamp": "2026-11-20T17:39:42.708076+00:00",
