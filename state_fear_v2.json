@@ -45,18 +45,16 @@
       "llm_reden": "Rule-based fallback: alle LLM agents gefaald."
     }
   },
-  "cooldown_tickers": [
-    "DOGE-EUR"
-  ],
+  "cooldown_tickers": [],
   "total_trades": 19,
   "wins": 9,
   "gross_win": 64.73278528995493,
   "gross_loss": 74.8793909163535,
   "win_rate": 47.3684,
   "profit_factor": 0.8645,
-  "total_return_pct": -1.4426,
-  "portfolio_total": 492.7872,
-  "open_positions_value": 309.7271,
+  "total_return_pct": -1.9039,
+  "portfolio_total": 490.4804,
+  "open_positions_value": 307.4203,
   "trades": [
     {
       "timestamp": "2026-11-20T17:39:42.708076+00:00",
